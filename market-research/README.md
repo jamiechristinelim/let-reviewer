@@ -19,6 +19,7 @@ tests (UPCAT, SAT/GRE/GMAT), and the flashcard/QBank tooling students actually u
 | [06-offline-and-data.md](06-offline-and-data.md) | Offline-first PWA storage, sync, and progress-durability patterns |
 | [07-applied-to-let-reviewer.md](07-applied-to-let-reviewer.md) | The part that matters: which of the above we should adopt, skip, or defer — mapped to this repo |
 | [08-revenue-models.md](08-revenue-models.md) | The open debate: pricing models available to us, what each costs to build, and a recommendation |
+| [09-design-language.md](09-design-language.md) | Visual teardown of competitors' design languages, patterns worth stealing from other industries, and where our "study journal" system stands |
 
 ## Conventions
 
